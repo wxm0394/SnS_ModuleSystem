@@ -58,9 +58,12 @@ def main():
         script_path = MS_DIR / script
         if not script_path.exists():
             raise FileNotFoundError(f"Missing build script: {script_path}")
-        # Invalidate mutable ID_* and module_* modules between steps in case an ID file was regenerated
+        # Invalidate mutable ID_*, module_*, and split data subpackage modules between steps
         for mod_name in list(sys.modules):
-            if mod_name.startswith(("ID_", "module_")) and mod_name != "module_info":
+            if mod_name != "module_info" and (
+                mod_name.startswith(("ID_", "module_", "menus.", "dialogs.", "scripts.", "troops."))
+                or mod_name in ("menus", "dialogs", "scripts", "troops")
+            ):
                 del sys.modules[mod_name]
         importlib.invalidate_caches()
         runpy.run_path(str(script_path), run_name="__main__")
