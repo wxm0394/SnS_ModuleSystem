@@ -1,0 +1,242 @@
+# -*- coding: utf-8 -*-
+from header_skins import *
+from ID_particle_systems import *
+from ID_sounds import *
+
+skins = [
+  (
+    "man", 0,
+    "man_body", "man_calf_l", "m_handL",
+    "male_head",
+    [
+    (20, 0, 0.700000, -0.600000, "Chin Size"),
+    (260, 0, -0.600000, 1.400000, "Chin Shape"),
+    (10, 0, -0.500000, 0.900000, "Chin Forward"),
+    (240, 0, 0.900000, -0.800000, "Jaw Width"),
+    (210, 0, -0.500000, 1.000000, "Jaw Position"),
+    (250, 0, 0.800000, -1.000000, "Mouth-Nose Distance"),
+    (200, 0, -0.300000, 1.000000, "Mouth Width"),
+    (50, 0, -1.500000, 1.000000, "Cheeks"),
+    (60, 0, -0.400000, 1.350000, "Nose Height"),
+    (70, 0, -0.600000, 0.700000, "Nose Width"),
+    (80, 0, 1.000000, -0.100000, "Nose Size"),
+    (270, 0, -0.500000, 1.000000, "Nose Shape"),
+    (90, 0, -0.200000, 1.400000, "Nose Bridge"),
+    (100, 0, -0.300000, 1.500000, "Cheek Bones"),
+    (150, 0, -0.200000, 3.000000, "Eye Width"),
+    (110, 0, 1.500000, -0.900000, "Eye to Eye Dist"),
+    (120, 0, 1.900000, -1.000000, "Eye Shape"),
+    (130, 0, -0.500000, 1.100000, "Eye Depth"),
+    (140, 0, 1.000000, -1.200000, "Eyelids"),
+    (160, 0, 1.300000, -0.200000, "Eyebrow Position"),
+    (170, 0, -0.100000, 1.900000, "Eyebrow Height"),
+    (220, 0, -0.100000, 0.900000, "Eyebrow Depth"),
+    (180, 0, -1.100000, 1.600000, "Eyebrow Shape"),
+    (230, 0, 1.200000, -0.700000, "Temple Width"),
+    (30, 0, -0.600000, 0.900000, "Face Depth"),
+    (40, 0, 0.900000, -0.600000, "Face Ratio"),
+    (190, 0, 0.000000, 0.950000, "Face Width"),
+    (280, 0, 0.000000, 1.000000, "Post-Edit")
+    ],
+    ["man_hair_s", "man_hair_m", "man_hair_n", "man_hair_o", "man_hair_y10", "man_hair_y12", "man_hair_p", "man_hair_r", "man_hair_q", "man_hair_v", "man_hair_t", "man_hair_y6", "man_hair_y3", "man_hair_y7", "man_hair_y9", "man_hair_y11", "man_hair_u", "man_hair_y", "man_hair_y2", "man_hair_y4"],
+    ["beard_e", "beard_d", "beard_k", "beard_l", "beard_i", "beard_j", "beard_z", "beard_m", "beard_n", "beard_y", "beard_p", "beard_o", "beard_v", "beard_f", "beard_b", "beard_c", "beard_t", "beard_u", "beard_r", "beard_s", "beard_a", "beard_h", "beard_g"],
+    ["hair_blonde"],
+    ["beard_blonde"],
+    [
+    ("manface_young_2", 4291551456, ["hair_blonde"], [4294967295, 4289742615, 4283443737]),
+    ("manface_midage", 4292866017, ["hair_blonde"], [4294967295, 4289742615, 4284689944, 4283443737, 4279832588]),
+    ("manface_young", 4291879136, ["hair_blonde"], [4286787610, 4283443737, 4279832588, 4278979865]),
+    ("manface_young_3", 4292668909, ["hair_blonde"], [4281276430, 4279702291, 4278190092]),
+    ("manface_7", 4290824392, ["hair_blonde"], [4279702291, 4278190092]),
+    ("manface_midage_2", 4259629272, ["hair_blonde"], [4283443737, 4279832588, 4278979865]),
+    ("manface_rugged", 4289768117, ["hair_blonde"], [4279702291, 4278190092]),
+    ("manface_african", 4286610570, ["hair_blonde"], [4279371784, 4278190092]),
+    ("manface_asian1", 4293126369, ["hair_blonde"], [4279702291, 4278190092]),
+    ("manface_asian2", 4293126369, ["hair_blonde"], [4279702291, 4278190092]),
+    ("manface_asian3", 4290492078, ["hair_blonde"], [4279702291, 4278190092]),
+    ("manface_mideast1", 4289638566, ["hair_blonde"], [4279702291, 4278190092]),
+    ("manface_mideast2", 4291872961, ["hair_blonde"], [4279702291, 4278190092]),
+    ("manface_mideast3", 4292929768, ["hair_blonde"], [4279702291, 4278190092]),
+    ("manface_black1", 4287063388, ["hair_blonde"], [4279702291, 4278190092]),
+    ("manface_black2", 4284101677, ["hair_blonde"], [4279702291, 4278190092]),
+    ("manface_black3", 4284697918, ["hair_blonde"], [4279702291, 4278190092]),
+    ("manface_white1", 4292929768, ["hair_blonde"], [4294967295, 4289742615, 4284689944, 4283443737, 4279832588]),
+    ("manface_white2", 4292929768, ["hair_blonde"], [4294967295, 4289742615, 4284689944, 4283443737, 4279832588, 4278979865]),
+    ("manface_white3", 4292929768, ["hair_blonde"], [4286787610, 4283443737, 4279832588, 4278979865]),
+    ("manface_young_2b", 4291551456, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4284942858, 4279703359, 4282410573]),
+    ("manface_midageb", 4292866017, ["hair_blonde"], [4294967295, 4289742615, 4284689944, 4283443737, 4279832588, 4284942858, 4279703359, 4282410573]),
+    ("manface_youngb", 4291879136, ["hair_blonde"], [4286787610, 4283443737, 4279832588, 4278979865, 4284942858, 4279703359, 4282410573]),
+    ("manface_young_3b", 4292668909, ["hair_blonde"], [4281276430, 4279702291, 4278190092, 4284942858, 4279703359, 4282410573]),
+    ("manface_7b", 4290824392, ["hair_blonde"], [4279702291, 4278190092, 4284942858, 4279703359, 4282410573]),
+    ("manface_midage_2b", 4259629272, ["hair_blonde"], [4283443737, 4279832588, 4278979865, 4284942858, 4279703359, 4282410573]),
+    ("manface_ruggedb", 4289768117, ["hair_blonde"], [4279702291, 4278190092, 4284942858, 4279703359, 4282410573]),
+    ("manface_africanb", 4286610570, ["hair_blonde"], [4279371784, 4278190092, 4284942858, 4279703359, 4282410573])
+    ],
+    [(0, "snd_man_die"), (1, "snd_man_hit"), (2, "snd_man_grunt"), (3, "snd_man_grunt_long"), (4, "snd_man_yell"), (6, "snd_man_victory")],
+    "skel_human", 1.000000,
+    psys_game_blood, psys_game_blood_2,
+    [
+    (1.700000, 1, (1.000000, 26), (1.000000, 23)),
+    (0.300000, -1, (1.000000, 26), (1.000000, 23)),
+    (1.700000, 1, (1.000000, 26), (1.000000, 24)),
+    (0.300000, -1, (1.000000, 20), (1.000000, 19)),
+    (1.700000, 1, (1.000000, 20), (1.000000, 19)),
+    (-0.700000, -1, (1.000000, 10), (-1.000000, 11)),
+    (0.700000, 1, (1.000000, 10), (-1.000000, 11)),
+    (2.700000, 1, (1.000000, 0), (1.000000, 5), (1.000000, 8), (-1.000000, 26))
+    ]
+  ),
+  (
+    "woman", 1,
+    "woman_body", "woman_calf_l", "f_handL",
+    "female_head",
+    [
+    (230, 0, 1.000000, -1.600000, "Chin Size"),
+    (220, 0, -1.400000, 1.000000, "Chin Shape"),
+    (10, 0, -1.400000, 1.400000, "Chin Forward"),
+    (20, 0, -1.400000, 1.400000, "Jaw Width"),
+    (40, 0, -2.000000, 1.000000, "Jaw Position"),
+    (270, 0, 1.000000, -0.600000, "Mouth-Nose Distance"),
+    (30, 0, -1.400000, 1.000000, "Mouth Width"),
+    (50, 0, -1.400000, 1.400000, "Cheeks"),
+    (60, 0, 1.000000, -1.000000, "Nose Height"),
+    (70, 0, -1.000000, 1.400000, "Nose Width"),
+    (80, 0, 2.000000, -2.000000, "Nose Size"),
+    (240, 0, 0.800000, -0.800000, "Nose Shape"),
+    (90, 0, -1.400000, 1.400000, "Jaw Neck", "skinkey_nose_bridge"),
+    (100, 0, -1.400000, 1.400000, "Cheek Bones"),
+    (150, 0, -1.000000, 1.000000, "Eye Width"),
+    (110, 0, 1.000000, -1.000000, "Eye to Eye Dist"),
+    (120, 0, 1.800000, -1.800000, "Eye Shape"),
+    (130, 0, -1.400000, 1.400000, "Eye Position", "skinkey_eye_depth"),
+    (140, 0, -2.000000, 3.000000, "Eyelids"),
+    (160, 0, 1.400000, -1.000000, "Lips Position", "skinkey_eyebrow_position"),
+    (170, 0, -1.800000, 1.400000, "Eyebrow Height"),
+    (250, 0, -0.800000, 0.800000, "Face Ratio", "skinkey_eyebrow_depth"),
+    (180, 0, -1.000000, 2.000000, "Eyebrow Shape"),
+    (260, 0, 1.000000, -1.000000, "Temple Width"),
+    (200, 0, 1.400000, -1.400000, "Face tall-short", "skinkey_face_depth"),
+    (210, 0, -1.400000, 1.400000, "Face Depth", "skinkey_face_ratio"),
+    (190, 0, -1.800000, 1.400000, "Face Width"),
+    (280, 0, 0.000000, 1.000000, "Post-Edit")
+    ],
+    ["woman_hair_p", "woman_hair_n", "woman_hair_o", "woman_hair_q", "woman_hair_r", "woman_hair_t", "woman_hair_s"],
+    [],
+    ["hair_blonde"],
+    [],
+    [
+    ("womanface_01", 4294176490, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_02", 4293588991, ["hair_blonde"], [4283443737, 4279832588, 4278979865]),
+    ("womanface_03", 4293193197, ["hair_blonde"], [4289021983, 4283443737, 4279832588, 4278979865]),
+    ("womanface_06", 4294242027, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_11", 4294374385, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588]),
+    ("womanface_12", 4293588991, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_14", 4293914606, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_16", 4294438120, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_17", 4293782245, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_18", 4294112242, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_19", 4293321957, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_20", 4293389034, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_21", 4293585634, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_22", 4293848296, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_07", 4293717739, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_09", 4294569960, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_10", 4294176749, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_13", 4293518821, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_15", 4293651437, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_10a", 4294377471, ["hair_blonde"], [4279371784, 4278190092]),
+    ("womanface_10aa", 4294377471, ["hair_blonde"], [4279371784, 4278190092]),
+    ("womanface_asia", 4293581760, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_04", 4292203448, ["hair_blonde"], [4279832588, 4278979865, 4278190092]),
+    ("womanface_08", 4293317044, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4278979865]),
+    ("womanface_10a4", 4294377471, ["hair_blonde"], [4279371784, 4278190092]),
+    ("womanface_05", 4286479493, ["hair_blonde"], [4279371784, 4278190092]),
+    ("womanface_youngb", 4294374385, ["hair_blonde"], [4294967295, 4289742615, 4283443737, 4279832588, 4284942858, 4279703359, 4282410573]),
+    ("womanface_bb", 4293588991, ["hair_blonde"], [4289021983, 4283443737, 4279832588, 4278979865, 4284942858, 4279703359, 4282410573]),
+    ("womanface_ab", 4293193197, ["hair_blonde"], [4283443737, 4279832588, 4278979865, 4284942858, 4279703359, 4282410573]),
+    ("womanface_brownb", 4290883965, ["hair_blonde"], [4279832588, 4278979865, 4278190092, 4284942858, 4279703359, 4282410573]),
+    ("womanface_africanb", 4286479493, ["hair_blonde"], [4279371784, 4278190092, 4284942858, 4279703359, 4282410573])
+    ],
+    [(0, "snd_woman_die"), (1, "snd_woman_hit")],
+    "skel_human", 1.000000,
+    psys_game_blood, psys_game_blood_2,
+    [
+    ]
+  ),
+  (
+    "corporeal_male", 0,
+    "CorporealBody", "CorporealFoot_L", "CorporealHand_L",
+    "CorporealHead",
+    [
+    ],
+    [],
+    [],
+    ["hair_blonde"],
+    ["beard_blonde"],
+    [
+    ("Corporeal", 4294967295, ["hair_blonde"], [4294967295])
+    ],
+    [(0, "snd_corporeal_male_die"), (1, "snd_corporeal_male_hit"), (2, "snd_corporeal_male_grunt"), (3, "snd_corporeal_male_grunt_long"), (4, "snd_corporeal_male_yell"), (6, "snd_corporeal_male_victory")],
+    "skel_human", 1.000000,
+    psys_game_blood, psys_game_blood_2,
+    [
+    ]
+  ),
+  (
+    "corporeal_female", 0,
+    "CorporealBody", "CorporealFoot_L", "CorporealHand_L",
+    "CorporealHead",
+    [
+    ],
+    [],
+    [],
+    ["hair_blonde"],
+    ["beard_blonde"],
+    [
+    ("Corporeal", 4294967295, ["hair_blonde"], [4294967295])
+    ],
+    [(0, "snd_corporeal_female_die"), (1, "snd_corporeal_female_hit")],
+    "skel_human", 1.000000,
+    psys_game_blood, psys_game_blood_2,
+    [
+    ]
+  ),
+  (
+    "incorporeal_male", 0,
+    "InvisModel", "InvisModel", "InvisModel",
+    "InvisModel",
+    [
+    ],
+    [],
+    [],
+    ["hair_blonde"],
+    ["beard_blonde"],
+    [
+    ("DiamondHands", 4294967295, ["hair_blonde"], [4294967295])
+    ],
+    [],
+    "skel_human", 1.000000,
+    psys_game_rain, psys_game_rain,
+    [
+    ]
+  ),
+  (
+    "incorporeal_female", 0,
+    "InvisModel", "InvisModel", "InvisModel",
+    "InvisModel",
+    [
+    ],
+    [],
+    [],
+    ["hair_blonde"],
+    ["beard_blonde"],
+    [
+    ("DiamondHands", 4294967295, ["hair_blonde"], [4294967295])
+    ],
+    [],
+    "skel_human", 1.000000,
+    psys_game_rain, psys_game_rain,
+    [
+    ]
+  )
+]

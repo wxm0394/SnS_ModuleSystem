@@ -1,0 +1,138 @@
+{
+  "actions.txt": {
+    "sha256": "aab59d4c05e20d49f7678898f41250724bb98a156f2e07d4507cf70c8632321a",
+    "size": 84280
+  },
+  "conversation.txt": {
+    "sha256": "ab41ac549b5fceb8aca40d8843a63d8e0c49ab67f8fb4d0bebb1c94150595b84",
+    "size": 926030
+  },
+  "dialog_states.txt": {
+    "sha256": "fb629d19b768fadaba94a94cba520974c2bd23efc5491b9e86ce020142b7cfee",
+    "size": 37679
+  },
+  "factions.txt": {
+    "sha256": "d810b2c3ed48f399129574a83e6f79f8744e70f826147c74249473d5b0c05aec",
+    "size": 12449
+  },
+  "game_variables.txt": {
+    "sha256": "ed11403d457e36f07526db93d435d184e5b6fd7836e1ab542cf7b67f9a96af5e",
+    "size": 53490
+  },
+  "info_pages.txt": {
+    "sha256": "3bd3c2a2e931c590bbf7b673a6560a9fb18f1a007e7d3c731a9a429823fcbd3f",
+    "size": 26
+  },
+  "item_kinds1.txt": {
+    "sha256": "ce58a6f4ed4478befd01ce009a811fd504a26e71b63251e7ed4c3fe6e8dbe64a",
+    "size": 133892
+  },
+  "map.txt": {
+    "sha256": "5f8a8f11cdbfac3968788149cef546465ea8885326fb84f6032fd76c75ecf32d",
+    "size": 2469467
+  },
+  "map_icons.txt": {
+    "sha256": "db96ef7c330124c8df7563c7b5ebd6c9073560472f39cdfbb49f6eb705a87d36",
+    "size": 12358
+  },
+  "menus.txt": {
+    "sha256": "ec3c98d41d09ffdf1d777c1a54697b9bd1f4cc78b5a5567708bac77a6451d175",
+    "size": 1199118
+  },
+  "meshes.txt": {
+    "sha256": "6e0ef627c1903743dc2ac93f72734d8e764de1e505ccb406f6f136ebd92b7d21",
+    "size": 85850
+  },
+  "mission_templates.txt": {
+    "sha256": "2941f602c0d69bad6174bd8ad42d14dbe50cd993b696bf9b36841c892099ff16",
+    "size": 1572962
+  },
+  "music.txt": {
+    "sha256": "5aa33aa82f79e9318bd02cd789793450c90b07770785f653e5dac63c495b2201",
+    "size": 3177
+  },
+  "particle_systems.txt": {
+    "sha256": "52dbb1bd76ca00226680595683dae91db329528a1773d35460d32fcd881532a5",
+    "size": 17141
+  },
+  "parties.txt": {
+    "sha256": "8a1604c356e11d6584e4860ab104d58ddd856bf544d1d9217a5ce4a3720c3b29",
+    "size": 28278
+  },
+  "party_templates.txt": {
+    "sha256": "705c4c8e461fb9074f7e495be57e08700ffb828c03ae1fbd54d99cd8a4d4df80",
+    "size": 9646
+  },
+  "postfx.txt": {
+    "sha256": "54c8e1b08c0b03d82aea17128cc99cbddb513046050bd7892a46c5805a8c00d2",
+    "size": 1210
+  },
+  "presentations.txt": {
+    "sha256": "5c3890c630940f08bdbe30fdbaa4fc4e70517846f45eb45608de47fe932586f9",
+    "size": 72580
+  },
+  "quests.txt": {
+    "sha256": "a3e37e7c1d335de1d85c2617bb17d55b6c051df001ad95cad184de290d2aa10d",
+    "size": 5037
+  },
+  "quick_strings.txt": {
+    "sha256": "eafb80b5ea8fbb10ce16fe99abd98acdf37b86f57a5173965f7ba00713017d1c",
+    "size": 144487
+  },
+  "scene_props.txt": {
+    "sha256": "bb1f501a8fc13b5bae3a19903cd4b7a3862c36372d33940c2d6d639a05c306d7",
+    "size": 56957
+  },
+  "scenes.txt": {
+    "sha256": "58097d87ed254ec5eef71e0e2f4ed9b2d682e6ed8944edd35691b331118a095e",
+    "size": 74617
+  },
+  "scripts.txt": {
+    "sha256": "bd4b967110ba7390df081cb2b674531b3f7df3651eaf60c5c02cfa1de4fe9ecf",
+    "size": 533296
+  },
+  "simple_triggers.txt": {
+    "sha256": "e36359c465502ad1a83c5c22b66219e547321a92c6c842045fe56cf3a0b282cd",
+    "size": 57436
+  },
+  "skills.txt": {
+    "sha256": "fa71767250397a8e9231c1e312927fa300eedb44c7340a106f6f56545f71d5b1",
+    "size": 4280
+  },
+  "skins.txt": {
+    "sha256": "c308f75a6e7d66d3b68108219dfbb37d797b2c1481897e7ae4c3aacefd048f4f",
+    "size": 11090
+  },
+  "sounds.txt": {
+    "sha256": "0eb0e743c0cc815e0e013c3d7f8d16191a520e9e9b095fc2c8a1a3e294da2e8c",
+    "size": 20302
+  },
+  "strings.txt": {
+    "sha256": "6fab05de0f193026a721106afd50f8da76651b2556aff34dca59b9222e9cb25b",
+    "size": 273436
+  },
+  "tableau_materials.txt": {
+    "sha256": "8445bad23ac98fc32d1814077404a410d9878a051590f774f5d0f934aa1c245f",
+    "size": 14777
+  },
+  "tag_uses.txt": {
+    "sha256": "a1f856adee1d3ba51b81d3b74bd9904d735257018cb7805f44443777863b2c53",
+    "size": 26
+  },
+  "triggers.txt": {
+    "sha256": "097e173ab787800cad6e70d4ee6a88c7ff0ee6ebd8d0b6a7533c132896d0fb9c",
+    "size": 139351
+  },
+  "troops.txt": {
+    "sha256": "074a0933a4f2902433be55655c1cfd572cb272a55b258ca441fcdaf6af1aed7b",
+    "size": 446028
+  },
+  "variable_uses.txt": {
+    "sha256": "06fe63e10448bc3c4536ddd2cedbe30a2032d18a3d00b5a18a14d3e46c03ffde",
+    "size": 2808
+  },
+  "variables.txt": {
+    "sha256": "eedbc3a640f52c58b9a9aa1beb7b9767d4d4173c70073f3fae11fa097d8492be",
+    "size": 23397
+  }
+}
