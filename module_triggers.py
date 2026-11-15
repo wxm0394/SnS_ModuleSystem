@@ -359,7 +359,7 @@ triggers = [
     (try_for_range, ":cur_center", p_town_1, p_castle_1),
       (party_get_slot, ":cur_merchant", ":cur_center", slot_town_merchant),
       (reset_item_probabilities, 100),
-      (try_for_range, ":cur_goods", 102, 177),
+      (try_for_range, ":cur_goods", trade_goods_begin, trade_goods_end),
         (store_add, ":cur_price_slot", ":cur_goods", ":item_to_price_slot"),
         (party_get_slot, ":cur_price", ":cur_center", ":cur_price_slot"),
         (assign, ":cur_probability", 100),
@@ -388,7 +388,7 @@ triggers = [
   ], [
     (reset_item_probabilities, 100),
     (set_merchandise_modifier_quality, 150),
-    (try_for_range, reg2, 591, 610),
+    (try_for_range, reg2, armor_merchants_begin, armor_merchants_end),
       (troop_add_merchandise, reg2, itp_type_body_armor, 16),
       (troop_add_merchandise, reg2, itp_type_head_armor, 16),
       (troop_add_merchandise, reg2, itp_type_foot_armor, 8),
@@ -407,7 +407,7 @@ triggers = [
   ], [
     (reset_item_probabilities, 100),
     (set_merchandise_modifier_quality, 150),
-    (try_for_range, reg2, 610, 629),
+    (try_for_range, reg2, weapon_merchants_begin, weapon_merchants_end),
       (troop_add_merchandise, reg2, itp_type_one_handed_wpn, 5),
       (troop_add_merchandise, reg2, itp_type_two_handed_wpn, 5),
       (troop_add_merchandise, reg2, itp_type_polearm, 5),
@@ -433,7 +433,7 @@ triggers = [
   ], [
     (reset_item_probabilities, 100),
     (set_merchandise_modifier_quality, 150),
-    (try_for_range, ":cur_merchant", 668, 687),
+    (try_for_range, ":cur_merchant", horse_merchants_begin, horse_merchants_end),
       (troop_add_merchandise, ":cur_merchant", itp_type_horse, 5),
       (troop_ensure_inventory_space, ":cur_merchant", 65),
       (troop_sort_inventory, ":cur_merchant"),
@@ -6536,7 +6536,7 @@ triggers = [
 
   # trigger #177
   (0.000000, 0.000000, 336.000000, [
-    (try_for_range, ":pretender", 485, 491),
+    (try_for_range, ":pretender", pretenders_begin, pretenders_end),
       (troop_set_slot, ":pretender", slot_troop_cur_center, 0),
       (neg|eq, ":pretender", "$supported_pretender"),
       (troop_get_slot, ":target_faction", ":pretender", slot_troop_original_faction),
@@ -6572,7 +6572,7 @@ triggers = [
   ], [
     (assign, ":npcs_in_party", 0),
     (assign, ":grievance_divisor", 100),
-    (try_for_range, ":npc1", 323, 357),
+    (try_for_range, ":npc1", companions_begin, companions_end),
       (main_party_has_troop, ":npc1"),
       (val_add, ":npcs_in_party", 1),
     (try_end),
@@ -6591,7 +6591,7 @@ triggers = [
       (try_end),
       (assign, "$personality_clash_after_24_hrs", 0),
     (try_end),
-    (try_for_range, ":npc", 323, 357),
+    (try_for_range, ":npc", companions_begin, companions_end),
       (troop_set_slot, ":npc", slot_troop_turned_down_twice, 0),
       (try_begin),
         (troop_slot_eq, ":npc", slot_troop_met, 1),

@@ -3668,7 +3668,7 @@ game_menus = [
         (set_visitor, ":cur_entry", ":mercenary_troop"),
         (val_add, ":cur_entry", 1),
       (try_end),
-      (try_for_range, ":companion_candidate", 323, 357),
+      (try_for_range, ":companion_candidate", companions_begin, companions_end),
         (troop_slot_eq, ":companion_candidate", slot_troop_occupation, 0),
         (troop_slot_eq, ":companion_candidate", slot_troop_cur_center, "$current_town"),
         (set_visitor, ":cur_entry", ":companion_candidate"),
@@ -4997,7 +4997,7 @@ game_menus = [
   ("price_and_production", 0, "Productions are:^{s1}^^Price factors are:^{s2}", "none", [
     (str_store_string, s1, "@ "),
     (str_store_string, s2, "@ "),
-    (try_for_range, ":cur_good", 102, 177),
+    (try_for_range, ":cur_good", trade_goods_begin, trade_goods_end),
       (store_sub, ":cur_good_slot", ":cur_good", 102),
       (val_add, ":cur_good_slot", slot_town_trade_good_productions_begin),
       (store_sub, ":cur_good_price_slot", ":cur_good", 102),
@@ -5462,7 +5462,7 @@ game_menus = [
   ], [
     ("continue", [
     ], "Continue...", [
-    (try_for_range, ":npc", 323, 357),
+    (try_for_range, ":npc", companions_begin, companions_end),
       (main_party_has_troop, ":npc"),
       (store_random_in_range, ":rand", 0, 100),
       (neg|ge, ":rand", 30),
@@ -6081,7 +6081,7 @@ game_menus = [
     ("continue", [
     ], "Continue...", [
     (try_begin),
-      (is_between, "$supported_pretender", 485, 491),
+      (is_between, "$supported_pretender", pretenders_begin, pretenders_end),
       (troop_slot_eq, "$supported_pretender", slot_troop_original_faction, "$g_notification_menu_var1"),
       (try_for_range, ":cur_troop", trp_npc1, trp_knight_1_1_wife),
         (store_troop_faction, ":cur_faction", ":cur_troop"),

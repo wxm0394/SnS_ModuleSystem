@@ -89,7 +89,7 @@ dialogs = [
   [anyone, "member_chat", [
     (store_conversation_troop, "$g_talk_troop"),
     (try_begin),
-      (is_between, "$g_talk_troop", 323, 357),
+      (is_between, "$g_talk_troop", companions_begin, companions_end),
       (talk_info_show, 1),
       (call_script, "script_setup_talk_info_companions"),
     (try_end),
@@ -115,7 +115,7 @@ dialogs = [
   [anyone, "event_triggered", [
     (store_conversation_troop, "$g_talk_troop"),
     (try_begin),
-      (is_between, "$g_talk_troop", 323, 357),
+      (is_between, "$g_talk_troop", companions_begin, companions_end),
       (talk_info_show, 1),
       (call_script, "script_setup_talk_info_companions"),
     (try_end),
@@ -2736,7 +2736,7 @@ dialogs = [
     (else_try),
       (assign, ":tmp_val", 100000),
       (assign, ":party_no", -1),
-      (try_for_range, ":i_loop", 19, 38),
+      (try_for_range, ":i_loop", towns_begin, towns_end),
         (store_distance_to_party_from_party, ":distance", ":i_loop", p_main_party),
         (neg|ge, ":distance", ":tmp_val"),
         (assign, ":tmp_val", ":distance"),

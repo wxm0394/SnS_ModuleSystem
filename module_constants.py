@@ -857,7 +857,7 @@ centers_begin = towns_begin
 centers_end   = villages_end
 
 training_grounds_begin   = "p_training_ground_1"
-training_grounds_end     = "p_Bridge_1"
+training_grounds_end     = "p_bridge_1"
 
 scenes_begin = "scn_town_1_center"
 scenes_end = "scn_castle_1_exterior"
@@ -868,11 +868,11 @@ spawn_points_end = "p_spawn_points_end"
 regular_troops_begin       = "trp_novice_fighter"
 regular_troops_end         = "trp_tournament_master"
 
-swadian_merc_parties_begin = "p_town_1_mercs"
-swadian_merc_parties_end   = "p_town_8_mercs"
-
-vaegir_merc_parties_begin  = "p_town_8_mercs"
-vaegir_merc_parties_end    = "p_zendar"
+# Unused in SnS / Warband (p_town_*_mercs not defined in module_parties):
+# swadian_merc_parties_begin = "p_town_1_mercs"
+# swadian_merc_parties_end   = "p_town_8_mercs"
+# vaegir_merc_parties_begin  = "p_town_8_mercs"
+# vaegir_merc_parties_end    = "p_zendar"
 
 arena_masters_begin    = "trp_town_1_arena_master"
 arena_masters_end      = "trp_town_1_armorer"
@@ -936,7 +936,7 @@ horses_end = "itm_arrows"
 weapons_begin = "itm_wooden_stick"
 weapons_end = "itm_wooden_shield"
 ranged_weapons_begin = "itm_jarid"
-ranged_weapons_end = "itm_torch"
+ranged_weapons_end = "itm_court_dress"
 armors_begin = "itm_leather_gloves"
 armors_end = "itm_wooden_stick"
 shields_begin = "itm_wooden_shield"

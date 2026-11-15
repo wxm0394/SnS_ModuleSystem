@@ -64,7 +64,7 @@ dialogs = [
 
   # dlga_start:companion_recruit_meet_again
   [anyone, "start", [
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (troop_slot_eq, "$g_talk_troop", slot_troop_occupation, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_met_previously, 1),
     (troop_slot_eq, "$g_talk_troop", slot_troop_playerparty_history, 0),
@@ -85,7 +85,7 @@ dialogs = [
   # dlga_start:companion_recruit_secondchance
   [anyone, "start", [
     (troop_has_item_equipped, "$g_talk_troop", "itm_hunter_crossbow2"),
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (troop_slot_eq, "$g_talk_troop", slot_troop_occupation, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_met_previously, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_playerparty_history, 0),
@@ -96,7 +96,7 @@ dialogs = [
   # dlga_start:companion_recruit_secondchance.1
   [anyone, "start", [
     (troop_has_item_equipped, "$g_talk_troop", "itm_ravenhead"),
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (troop_slot_eq, "$g_talk_troop", slot_troop_occupation, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_met_previously, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_playerparty_history, 0),
@@ -106,7 +106,7 @@ dialogs = [
 
   # dlga_start:companion_recruit_secondchance.2
   [anyone, "start", [
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (troop_slot_eq, "$g_talk_troop", slot_troop_occupation, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_met_previously, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_playerparty_history, 0),
@@ -164,7 +164,7 @@ dialogs = [
   # dlga_start:companion_rehire
   [anyone, "start", [
     (troop_has_item_equipped, "$g_talk_troop", "itm_hunter_crossbow2"),
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (neg|troop_slot_eq, "$g_talk_troop", slot_troop_occupation, slto_kingdom_hero),
     (troop_slot_eq, "$g_talk_troop", slot_troop_playerparty_history, 4),
   ], "...", "companion_rehire", [
@@ -173,7 +173,7 @@ dialogs = [
   # dlga_start:companion_rehire.1
   [anyone, "start", [
     (troop_has_item_equipped, "$g_talk_troop", "itm_ravenhead"),
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (neg|troop_slot_eq, "$g_talk_troop", slot_troop_occupation, slto_kingdom_hero),
     (troop_slot_eq, "$g_talk_troop", slot_troop_playerparty_history, 4),
   ], "Life.", "companion_rehire", [
@@ -181,7 +181,7 @@ dialogs = [
 
   # dlga_start:companion_rehire.2
   [anyone, "start", [
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (neg|troop_slot_eq, "$g_talk_troop", slot_troop_occupation, slto_kingdom_hero),
     (troop_slot_eq, "$g_talk_troop", slot_troop_playerparty_history, 4),
   ], "My offer to rejoin you still stands, if you'll have me.", "companion_rehire", [
@@ -190,7 +190,7 @@ dialogs = [
   # dlga_start:companion_rehire
   [anyone, "start", [
     (troop_has_item_equipped, "$g_talk_troop", "itm_hunter_crossbow2"),
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (neg|troop_slot_eq, "$g_talk_troop", slot_troop_occupation, slto_kingdom_hero),
     (troop_slot_eq, "$g_talk_troop", slot_troop_playerparty_history, pp_history_scattered),
     (assign, ":battle_fate", "str_battle_fate_1"),
@@ -206,7 +206,7 @@ dialogs = [
   # dlga_start:companion_rehire.3
   [anyone, "start", [
     (troop_has_item_equipped, "$g_talk_troop", "itm_ravenhead"),
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (neg|troop_slot_eq, "$g_talk_troop", slot_troop_occupation, slto_kingdom_hero),
     (troop_slot_eq, "$g_talk_troop", slot_troop_playerparty_history, 1),
     (assign, ":tmp_val", "str_battle_fate_1"),
@@ -221,7 +221,7 @@ dialogs = [
 
   # dlga_start:companion_rehire.4
   [anyone, "start", [
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (neg|troop_slot_eq, "$g_talk_troop", slot_troop_occupation, slto_kingdom_hero),
     (troop_slot_eq, "$g_talk_troop", slot_troop_playerparty_history, 1),
     (assign, ":tmp_val", "str_battle_fate_1"),
@@ -236,7 +236,7 @@ dialogs = [
 
   # dlga_start:companion_rehire.5
   [anyone, "start", [
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (troop_slot_eq, "$g_talk_troop", slot_troop_occupation, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_turned_down_twice, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_playerparty_history, pp_history_quit),
@@ -249,7 +249,7 @@ dialogs = [
   # dlga_start:companion_was_dismissed
   [anyone, "start", [
     (troop_has_item_equipped, "$g_talk_troop", "itm_hunter_crossbow2"),
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (troop_slot_eq, "$g_talk_troop", slot_troop_occupation, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_playerparty_history, pp_history_dismissed),
     (troop_get_slot, ":honorific", "$g_talk_troop", slot_troop_honorific),
@@ -263,7 +263,7 @@ dialogs = [
   # dlga_start:companion_was_dismissed.1
   [anyone, "start", [
     (troop_has_item_equipped, "$g_talk_troop", "itm_ravenhead"),
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (troop_slot_eq, "$g_talk_troop", slot_troop_occupation, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_playerparty_history, 2),
     (troop_get_slot, ":honorific", "$g_talk_troop", slot_troop_honorific),
@@ -276,7 +276,7 @@ dialogs = [
 
   # dlga_start:companion_was_dismissed.2
   [anyone, "start", [
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (troop_slot_eq, "$g_talk_troop", slot_troop_occupation, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_playerparty_history, 2),
     (troop_get_slot, ":honorific", "$g_talk_troop", slot_troop_honorific),
@@ -393,7 +393,7 @@ dialogs = [
     (call_script, "script_give_center_to_lord", "$g_center_taken_by_player_faction", ":temp", 0),
     (try_begin),
       (party_slot_eq, "$g_center_taken_by_player_faction", slot_party_type, spt_town),
-      (try_for_range, ":i_loop", 78, 168),
+      (try_for_range, ":i_loop", villages_begin, villages_end),
         (party_slot_eq, ":i_loop", slot_village_bound_center, "$g_center_taken_by_player_faction"),
         (store_faction_of_party, ":faction_no", ":i_loop"),
         (eq, ":faction_no", fac_player_supporters_faction),
@@ -430,7 +430,7 @@ dialogs = [
   # dlga_minister_grant_fief_select:minister_grant_fief_select_recipient
   [anyone|plyr|repeat_for_parties, "minister_grant_fief_select", [
     (store_repeat_object, ":repeat_object"),
-    (is_between, ":repeat_object", 19, 168),
+    (is_between, ":repeat_object", centers_begin, centers_end),
     (store_faction_of_party, ":faction_no", ":repeat_object"),
     (eq, ":faction_no", fac_player_supporters_faction),
     (party_get_slot, ":lord", ":repeat_object", slot_town_lord),
@@ -1434,7 +1434,7 @@ dialogs = [
     (assign, "$town_to_rebel", 0),
     (assign, "$town_to_approach", 0),
     (troop_get_slot, ":rebellion_target_faction", "$g_talk_troop", slot_troop_original_faction),
-    (try_for_range, ":town", 19, 38),
+    (try_for_range, ":town", towns_begin, towns_end),
       (store_faction_of_party, ":town_faction", ":town"),
       (eq, ":town_faction", ":rebellion_target_faction"),
       (party_get_slot, ":siege_state", ":town", slot_village_state),
@@ -1826,7 +1826,7 @@ dialogs = [
     (try_begin),
       (eq, "$background_answer_3", cb3_assassin),
       (call_script, "script_change_player_relation_with_troop", "$g_talk_troop", 20),
-      (try_for_range, ":i_loop", 358, 491),
+      (try_for_range, ":i_loop", kingdom_heroes_begin, kingdom_heroes_end),
         (store_troop_faction, ":faction_no", ":i_loop"),
         (eq, ":faction_no", "$players_kingdom"),
         (neg|eq, ":i_loop", "$g_talk_troop"),
@@ -1839,7 +1839,7 @@ dialogs = [
       (call_script, "script_end_quest", qst_raid_caravan_to_start_war),
     (else_try),
       (call_script, "script_change_player_relation_with_troop", "$g_talk_troop", 10),
-      (try_for_range, ":i_loop", 358, 491),
+      (try_for_range, ":i_loop", kingdom_heroes_begin, kingdom_heroes_end),
         (store_troop_faction, ":faction_no", ":i_loop"),
         (eq, ":faction_no", "$players_kingdom"),
         (neg|eq, ":i_loop", "$g_talk_troop"),
@@ -3218,7 +3218,7 @@ dialogs = [
   [anyone|plyr, "lord_convince_evil6", [
   ], "It is already being done, as we speak. Forgive me, but I could not allow for you to say no... greater things are at stake here, and there is little time to prepare. I will repair the hole in the wall of your treasury before I leave...", "lord_convince_evil7", [
     (store_troop_faction, ":faction_no", "$g_talk_troop"),
-    (try_for_range, ":i_loop", 19, 168),
+    (try_for_range, ":i_loop", centers_begin, centers_end),
       (store_faction_of_party, ":faction_no_2", ":i_loop"),
       (eq, ":faction_no_2", ":faction_no"),
       (party_add_members, ":i_loop", "trp_fistofthegods", 4),
@@ -3599,7 +3599,7 @@ dialogs = [
   [anyone|plyr|repeat_for_troops, "lord_talk_ask_location_2", [
     (store_repeat_object, ":repeat_object"),
     (neg|eq, "$g_talk_troop", ":repeat_object"),
-    (is_between, ":repeat_object", 358, 512),
+    (is_between, ":repeat_object", heroes_begin, heroes_end),
     (this_or_next|troop_slot_eq, ":repeat_object", slot_troop_occupation, slto_kingdom_hero),
     (troop_slot_eq, ":repeat_object", slot_troop_occupation, slto_kingdom_lady),
     (store_troop_faction, ":faction_no", ":repeat_object"),
@@ -3793,7 +3793,7 @@ dialogs = [
     (faction_slot_eq, "$g_talk_troop_faction", slot_faction_leader, "$g_talk_troop"),
     (troop_slot_eq, "$g_talk_troop", slot_troop_discussed_rebellion, 0),
     (assign, ":pretender", 0),
-    (try_for_range, ":possible_pretender", 485, 491),
+    (try_for_range, ":possible_pretender", pretenders_begin, pretenders_end),
       (troop_slot_eq, ":possible_pretender", slot_troop_original_faction, "$g_talk_troop_faction"),
       (assign, ":pretender", ":possible_pretender"),
     (try_end),
@@ -4448,7 +4448,7 @@ dialogs = [
   # dlga_knight_offer_join:knight_offer_join_2
   [anyone, "knight_offer_join", [
     (assign, ":num_player_companions", 0),
-    (try_for_range, ":hero_id", 358, 512),
+    (try_for_range, ":hero_id", heroes_begin, heroes_end),
       (troop_slot_eq, ":hero_id", slot_troop_occupation, slto_player_companion),
       (val_add, ":num_player_companions", 1),
     (try_end),

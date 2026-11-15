@@ -745,7 +745,7 @@ dialogs = [
   # dlga_lady_restore_relation_2:lady_restore_relation_2b
   [anyone|plyr|repeat_for_troops, "lady_restore_relation_2", [
     (store_repeat_object, ":repeat_object"),
-    (is_between, ":repeat_object", 358, 512),
+    (is_between, ":repeat_object", heroes_begin, heroes_end),
     (store_troop_faction, ":faction_no", ":repeat_object"),
     (eq, "$g_talk_troop_faction", ":faction_no"),
     (call_script, "script_troop_get_player_relation", ":repeat_object"),
@@ -1168,7 +1168,7 @@ dialogs = [
   # dlga_seneschal_ask_about_someone_2:seneschal_ask_about_someone_3
   [anyone|plyr|repeat_for_troops, "seneschal_ask_about_someone_2", [
     (store_repeat_object, ":troop_no"),
-    (is_between, ":troop_no", 358, 512),
+    (is_between, ":troop_no", heroes_begin, heroes_end),
     (store_troop_faction, ":faction_no", ":troop_no"),
     (eq, "$g_encountered_party_faction", ":faction_no"),
     (str_store_troop_name, s1, ":troop_no"),
@@ -1254,7 +1254,7 @@ dialogs = [
   # dlga_seneschal_ask_location_2:seneschal_ask_location_3
   [anyone|plyr|repeat_for_troops, "seneschal_ask_location_2", [
     (store_repeat_object, ":troop_no"),
-    (is_between, ":troop_no", 358, 512),
+    (is_between, ":troop_no", heroes_begin, heroes_end),
     (store_troop_faction, ":faction_no", ":troop_no"),
     (eq, "$g_encountered_party_faction", ":faction_no"),
     (str_store_troop_name, s1, ":troop_no"),
@@ -3317,7 +3317,7 @@ dialogs = [
   # dlga_tavern_traveler_pretender_location_ask:tavern_traveler_pretender_location_ask_2
   [anyone|plyr|repeat_for_troops, "tavern_traveler_pretender_location_ask", [
     (store_repeat_object, ":repeat_object"),
-    (is_between, ":repeat_object", 485, 491),
+    (is_between, ":repeat_object", pretenders_begin, pretenders_end),
     (neg|troop_slot_eq, ":repeat_object", slot_troop_occupation, slto_kingdom_hero),
     (troop_slot_ge, ":repeat_object", slot_troop_cur_center, 1),
     (str_store_troop_name, s11, ":repeat_object"),
@@ -3370,7 +3370,7 @@ dialogs = [
   # dlga_tavern_traveler_companion_location_ask:tavern_traveler_companion_location_ask_2
   [anyone|plyr|repeat_for_troops, "tavern_traveler_companion_location_ask", [
     (store_repeat_object, ":troop_no"),
-    (is_between, ":troop_no", 323, 357),
+    (is_between, ":troop_no", companions_begin, companions_end),
     (troop_slot_ge, ":troop_no", slot_troop_cur_center, 1),
     (troop_slot_ge, ":troop_no", slot_troop_playerparty_history, 1),
     (str_store_troop_name, s11, ":troop_no"),
@@ -3970,7 +3970,7 @@ dialogs = [
   [anyone|plyr|repeat_for_100, "mayor_looters_quest_goods_response", [
     (store_repeat_object, ":goods"),
     (val_add, ":goods", 102),
-    (is_between, ":goods", 102, 177),
+    (is_between, ":goods", trade_goods_begin, trade_goods_end),
     (player_has_item, ":goods"),
     (str_store_item_name, s5, ":goods"),
   ], "{s5}.", "mayor_looters_quest_goods_2", [
@@ -5099,7 +5099,7 @@ dialogs = [
 
   # dlga_start:village_elder_deliver_cattle_thank
   [anyone, "start", [
-    (is_between, "$g_talk_troop", 706, 796),
+    (is_between, "$g_talk_troop", village_elders_begin, village_elders_end),
     (store_partner_quest, ":elder_quest"),
     (eq, ":elder_quest", 35),
     (check_quest_succeeded, ":elder_quest"),
@@ -5121,7 +5121,7 @@ dialogs = [
 
   # dlga_start:village_elder_talk
   [anyone, "start", [
-    (is_between, "$g_talk_troop", 706, 796),
+    (is_between, "$g_talk_troop", village_elders_begin, village_elders_end),
     (eq, "$g_talk_troop_met", 0),
     (str_store_party_name, s9, "$current_town"),
   ], "Good day, {sir/madam}, and welcome to {s9}. I am the elder of this village.", "village_elder_talk", [
@@ -5129,7 +5129,7 @@ dialogs = [
 
   # dlga_start:village_elder_talk.1
   [anyone, "start", [
-    (is_between, "$g_talk_troop", 706, 796),
+    (is_between, "$g_talk_troop", village_elders_begin, village_elders_end),
     (eq, "$g_talk_troop_met", 0),
     (str_store_party_name, s9, "$current_town"),
     (party_slot_eq, "$current_town", slot_town_lord, 0),
@@ -5138,14 +5138,14 @@ dialogs = [
 
   # dlga_start:village_elder_talk.2
   [anyone, "start", [
-    (is_between, "$g_talk_troop", 706, 796),
+    (is_between, "$g_talk_troop", village_elders_begin, village_elders_end),
     (party_slot_eq, "$current_town", slot_town_lord, 0),
   ], "{My lord/My lady}, you honour our humble village with your presence.", "village_elder_talk", [
   ]],
 
   # dlga_start:village_elder_talk.3
   [anyone, "start", [
-    (is_between, "$g_talk_troop", 706, 796),
+    (is_between, "$g_talk_troop", village_elders_begin, village_elders_end),
   ], "Good day, {sir/madam}.", "village_elder_talk", [
   ]],
 
@@ -5794,7 +5794,7 @@ dialogs = [
   # dlga_start:arena_intro_1
   [anyone, "start", [
     (store_conversation_troop, reg1),
-    (is_between, reg1, 572, 591),
+    (is_between, reg1, arena_masters_begin, arena_masters_end),
     (assign, "$arena_reward_asked", 0),
     (assign, "$arena_tournaments_asked", 0),
     (eq, 1, 0),
@@ -5804,7 +5804,7 @@ dialogs = [
   # dlga_start:arena_intro_1.1
   [anyone, "start", [
     (store_conversation_troop, reg1),
-    (is_between, reg1, 572, 591),
+    (is_between, reg1, arena_masters_begin, arena_masters_end),
     (eq, "$arena_master_first_talk", 0),
   ], "Good day friend. If you came to watch the tournaments you came in vain. There won't be a tournament here anytime soon.", "arena_intro_1", [
     (assign, "$arena_master_first_talk", 1),
@@ -5879,7 +5879,7 @@ dialogs = [
   # dlga_start:arena_master_intro_1
   [anyone, "start", [
     (store_conversation_troop, reg1),
-    (is_between, reg1, 572, 591),
+    (is_between, reg1, arena_masters_begin, arena_masters_end),
     (eq, "$g_talk_troop_met", 0),
   ], "Hello. You seem to be new here. Care to share your name?", "arena_master_intro_1", [
   ]],
@@ -5899,7 +5899,7 @@ dialogs = [
   # dlga_start:arena_master_fight_result
   [anyone|auto_proceed, "start", [
     (store_conversation_troop, reg1),
-    (is_between, reg1, 572, 591),
+    (is_between, reg1, arena_masters_begin, arena_masters_end),
     (eq, "$last_training_fight_town", "$current_town"),
     (store_current_hours, ":cur_hours"),
     (val_add, ":cur_hours", -4),
@@ -5985,7 +5985,7 @@ dialogs = [
   # dlga_start:arena_master_pre_talk
   [anyone, "start", [
     (store_conversation_troop, reg1),
-    (is_between, reg1, 572, 591),
+    (is_between, reg1, arena_masters_begin, arena_masters_end),
   ], "Hello {playername}. Good to see you again.", "arena_master_pre_talk", [
     (assign, "$arena_reward_asked", 0),
   ]],
@@ -6581,7 +6581,7 @@ dialogs = [
     (try_end),
     (str_clear, s5),
     (assign, reg20, 0),
-    (try_for_range, ":cur_good", 102, 177),
+    (try_for_range, ":cur_good", trade_goods_begin, trade_goods_end),
       (store_sub, ":cur_good_slot", ":cur_good", 102),
       (val_add, ":cur_good_slot", slot_town_trade_good_productions_begin),
       (party_get_slot, ":production", "$g_encountered_party", ":cur_good_slot"),

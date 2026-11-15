@@ -502,7 +502,7 @@ scripts = [
         (get_party_ai_behavior, ":ai_behavior", ":party_no"),
         (eq, ":ai_behavior", ai_bhvr_travel_to_party),
         (get_party_ai_object, ":ai_object", ":party_no"),
-        (is_between, ":ai_object", 19, 168),
+        (is_between, ":ai_object", centers_begin, centers_end),
         (call_script, "script_get_closest_center", ":party_no"),
         (str_store_party_name_link, s4, reg0),
         (str_store_party_name_link, s3, ":ai_object"),
@@ -627,7 +627,7 @@ scripts = [
       (set_visitor, ":cur_pos", ":stack_troop"),
       (val_add, ":cur_pos", 1),
     (try_end),
-    (try_for_range, ":cur_troop", 358, 512),
+    (try_for_range, ":cur_troop", heroes_begin, heroes_end),
       (troop_slot_eq, ":cur_troop", slot_troop_occupation, slto_kingdom_lady),
       (troop_slot_eq, ":cur_troop", slot_troop_cur_center, ":center_no"),
       (neg|ge, ":cur_pos", 32),
@@ -1730,7 +1730,7 @@ scripts = [
 
   # script_complete_family_relations
   ("complete_family_relations", [
-    (try_for_range, ":troop_id", 358, 512),
+    (try_for_range, ":troop_id", heroes_begin, heroes_end),
       (troop_get_type, ":troop_gender", ":troop_id"),
       (val_mod, ":troop_gender", 2),
       (try_begin),

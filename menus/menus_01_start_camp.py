@@ -2759,7 +2759,7 @@ game_menus = [
     ("view_character_report", [
     (eq, "$cheat_mode", 1),
     ], "NPC status check.", [
-    (try_for_range, ":npc", 323, 357),
+    (try_for_range, ":npc", companions_begin, companions_end),
       (main_party_has_troop, ":npc"),
       (str_store_troop_name, s4, ":npc"),
       (troop_get_slot, reg3, ":npc", slot_troop_morality_state),
@@ -6146,7 +6146,7 @@ game_menus = [
       (call_script, "script_give_center_to_faction_aux", "p_castle_38", "fac_kingdom_6"),
       (call_script, "script_give_center_to_faction_aux", "p_castle_39", "fac_kingdom_6"),
       (call_script, "script_give_center_to_faction_aux", "p_castle_40", "fac_kingdom_6"),
-      (try_for_range, ":i_loop", 78, 168),
+      (try_for_range, ":i_loop", villages_begin, villages_end),
         (call_script, "script_give_center_to_faction_aux", ":i_loop", "fac_kingdom_6"),
       (try_end),
       (call_script, "script_update_all_notes"),

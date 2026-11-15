@@ -5760,7 +5760,7 @@ dialogs = [
   # dlga_member_fief_grant_2:member_fief_grant_3
   [anyone|plyr|repeat_for_parties, "member_fief_grant_2", [
     (store_repeat_object, ":repeat_object"),
-    (is_between, ":repeat_object", 19, 168),
+    (is_between, ":repeat_object", centers_begin, centers_end),
     (store_faction_of_party, ":faction_no", ":repeat_object"),
     (eq, ":faction_no", fac_player_supporters_faction),
     (neg|party_slot_ge, ":repeat_object", slot_town_lord, 323),
@@ -5951,7 +5951,7 @@ dialogs = [
   # dlga_start:close_window.63
   [anyone, "start", [
     (troop_has_item_equipped, "$g_talk_troop", "itm_hunter_crossbow2"),
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (eq, "$talk_context", tc_tavern_talk),
     (main_party_has_troop, "$g_talk_troop"),
   ], "...", "close_window", [
@@ -5960,7 +5960,7 @@ dialogs = [
   # dlga_start:close_window.64
   [anyone, "start", [
     (troop_has_item_equipped, "$g_talk_troop", "itm_ravenhead"),
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (eq, "$talk_context", tc_tavern_talk),
     (main_party_has_troop, "$g_talk_troop"),
   ], "Nevermore...", "close_window", [
@@ -5968,7 +5968,7 @@ dialogs = [
 
   # dlga_start:close_window.65
   [anyone, "start", [
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (eq, "$talk_context", tc_tavern_talk),
     (main_party_has_troop, "$g_talk_troop"),
   ], "Let's leave whenever you are ready.", "close_window", [
@@ -5977,7 +5977,7 @@ dialogs = [
   # dlga_start:close_window.66
   [anyone, "start", [
     (troop_has_item_equipped, "$g_talk_troop", "itm_hunter_crossbow2"),
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (troop_slot_eq, "$g_talk_troop", slot_troop_occupation, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_turned_down_twice, 1),
   ], "...", "close_window", [
@@ -5986,7 +5986,7 @@ dialogs = [
   # dlga_start:close_window.67
   [anyone, "start", [
     (troop_has_item_equipped, "$g_talk_troop", "itm_ravenhead"),
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (troop_slot_eq, "$g_talk_troop", slot_troop_occupation, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_turned_down_twice, 1),
   ], "Nevermore!", "close_window", [
@@ -5994,7 +5994,7 @@ dialogs = [
 
   # dlga_start:close_window.68
   [anyone, "start", [
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (troop_slot_eq, "$g_talk_troop", slot_troop_occupation, 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_turned_down_twice, 1),
   ], "Please do not waste any more of my time today, {sir/madame}. Perhaps we shall meet again in our travels.", "close_window", [
@@ -6002,7 +6002,7 @@ dialogs = [
 
   # dlga_start:companion_recruit_intro_response
   [anyone, "start", [
-    (is_between, "$g_talk_troop", 323, 357),
+    (is_between, "$g_talk_troop", companions_begin, companions_end),
     (try_begin),
       (eq, "$g_talk_troop", trp_npc17),
       (assign, "$bloodrm", 1),
