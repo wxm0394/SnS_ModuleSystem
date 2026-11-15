@@ -1145,7 +1145,7 @@ simple_triggers = [
             (neg|ge, ":cur_distance", 20),
             (party_get_position, pos1, ":cur_party"),
             (party_get_position, pos2, ":cur_center"),
-            (neg|position_is_behind_position_wb, pos2, pos1),
+            (neg|position_is_behind_position, pos2, pos1),
             (call_script, "script_party_set_ai_state", ":cur_party", spai_retreating_to_center, ":cur_center"),
             (assign, ":done", 1),
           (try_end),

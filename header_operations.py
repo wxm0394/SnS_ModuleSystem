@@ -136,12 +136,19 @@ copy_position                   = 700 # copies position_no_2 to position_no_1
 init_position                   = 701 # (init_position,<position_no>),
 get_trigger_object_position     = 702 # (get_trigger_object_position,<position_no>),
 
-get_distance_between_positions  = 710 # gets distance in centimeters.
-				      # (get_distance_between_positions,<destination>,<position_no_1>,<position_no_2>),
-position_is_behind_position     = 713 # (position_is_behind_position,<position_no_1>,<position_no_2>),
-
-position_transform_position_to_parent = 715 # (position_transform_position_to_parent,<dest_position_no>,<position_no>,<position_no_to_be_transformed>),
-position_transform_position_to_local  = 716 # (position_transform_position_to_local, <dest_position_no>,<position_no>,<position_no_to_be_transformed>),
+get_distance_between_positions              = 710 # gets distance in centimeters.
+                                              # (get_distance_between_positions,<destination>,<position_no_1>,<position_no_2>),
+get_distance_between_positions_in_meters    = 711 # gets distance in meters.
+                                              # (get_distance_between_positions_in_meters,<destination>,<position_no_1>,<position_no_2>),
+get_sq_distance_between_positions           = 712 # gets squared distance in centimeters
+                                              # (get_sq_distance_between_positions,<destination>,<position_no_1>,<position_no_2>),
+get_sq_distance_between_positions_in_meters = 713 # gets squared distance in meters
+                                              # (get_sq_distance_between_positions_in_meters,<destination>,<position_no_1>,<position_no_2>),
+position_is_behind_position                 = 714 # (position_is_behind_position,<position_no_1>,<position_no_2>),
+get_sq_distance_between_position_heights    = 715 # gets squared distance in centimeters
+                                              # (get_sq_distance_between_position_heights,<destination>,<position_no_1>,<position_no_2>),
+position_transform_position_to_parent       = 716 # (position_transform_position_to_parent,<dest_position_no>,<position_no>,<position_no_to_be_transformed>),
+position_transform_position_to_local        = 717 # (position_transform_position_to_local, <dest_position_no>,<position_no>,<position_no_to_be_transformed>),
 
 position_copy_rotation          = 718 # (position_copy_rotation,<position_no_1>,<position_no_2>), copies rotation of position_no_2 to position_no_1
 position_copy_origin            = 719 # (position_copy_origin,<position_no_1>,<position_no_2>), copies origin of position_no_2 to position_no_1
@@ -896,6 +903,10 @@ lhs_operations = [try_for_range,
                   quest_get_slot,
                   item_get_slot,
                   get_distance_between_positions,
+                  get_distance_between_positions_in_meters,
+                  get_sq_distance_between_positions,
+                  get_sq_distance_between_positions_in_meters,
+                  get_sq_distance_between_position_heights,
                   position_get_x,
                   position_get_y,
                   position_get_z,
@@ -1130,7 +1141,7 @@ can_fail_operations = [ge,
                        ]
 
 
-# === M&B 1.011 / SnS 扩展操作码补丁 ===
+# === Warband 1.174 扩展操作码 ===
 is_presentation_active            = 903
 create_simple_text_box_overlay    = 919
 overlay_set_display               = 947
@@ -1139,18 +1150,5 @@ faction_set_note_available        = 1096
 party_set_note_available          = 1097
 troop_set_name                    = 1501
 agent_is_active                   = 1712
-# 1.011/Warband 顺延偏移定位指令 (713/716 为 1.010 兼容编号，保留勿改)
-position_is_behind_position_wb           = 714
-position_transform_position_to_local_wb  = 717
-
-op_1095 = 1095
-op_1096 = 1096
-op_1097 = 1097
-op_1501 = 1501
-op_1712 = 1712
-op_714 = 714
-op_717 = 717
-op_903 = 903
-op_919 = 919
-op_947 = 947
-lhs_operations += [714, 717]
+# position_transform_position_to_local takes destination position register
+lhs_operations += [position_transform_position_to_local]
