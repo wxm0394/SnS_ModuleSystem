@@ -2987,6 +2987,13 @@ dialogs = [
   ], "Not yet...", "close_window", [
   ]],
 
+  # dlga_cardgamestone5:close_window
+  [anyone, "cardgamestone5", [
+  ], "Alright, here we go!", "close_window", [
+    (jump_to_menu, "mnu_bulletchooser"),
+    (finish_mission),
+  ]],
+
   # dlga_cardgame4:close_window
   [anyone, "cardgame4", [
   ], "Alright, here we go!", "close_window", [
@@ -6330,9 +6337,9 @@ dialogs = [
     (remove_member_from_party, trp_brigand),
   ]],
 
-  # dlga_sell_prisoner_outlaws:sell_prisoner_outlaws_finished
+  # dlga_sell_prisoner_outlaws:close_window
   [anyone, "sell_prisoner_outlaws", [
-  ], "I suppose that'll be all, then.", "sell_prisoner_outlaws_finished", [
+  ], "I suppose that'll be all, then.", "close_window", [
   ]],
 
   # dlga_prisoner_chat:prisoner_chat_2

@@ -2944,19 +2944,20 @@ dialogs = [
   ], "[Leave]", "close_window", [
   ]],
 
-  # dlga_start:member_wilderness_talk
+  # dlga_start:companion_rehire.wilderness
   [anyone, "start", [
     (troop_slot_eq, "$g_talk_troop", slot_troop_occupation, slto_player_companion),
     (neg|main_party_has_troop, "$g_talk_troop"),
     (eq, "$talk_context", tc_party_encounter),
-  ], "Do you want me to rejoin you?", "member_wilderness_talk", [
+  ], "Do you want me to rejoin you?", "companion_rehire", [
   ]],
 
-  # dlga_start:member_inn_talk
+  # dlga_start:companion_rehire.inn
   [anyone, "start", [
+    (troop_slot_eq, "$g_talk_troop", slot_troop_occupation, slto_player_companion),
     (neg|main_party_has_troop, "$g_talk_troop"),
     (eq, "$g_encountered_party", p_four_ways_inn),
-  ], "Do you want me to rejoin you?", "member_inn_talk", [
+  ], "Do you want me to rejoin you?", "companion_rehire", [
   ]],
 
   # dlga_member_chat:kidnapped_girl_chat_1
