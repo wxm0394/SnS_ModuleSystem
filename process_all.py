@@ -1,20 +1,16 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-Single-process build runner for Solid & Shade ModuleSystem.
-
-Executes all 28 `process_*.py` build scripts sequentially inside one Python 3
-interpreter, clearing generated `ID_*` / `module_*` caches between steps so
-newly generated ID headers are always picked up cleanly.
-"""
+"""Single-process build runner for Solid & Shade ModuleSystem (TLD-layered architecture)."""
 
 import importlib
+import os
 import runpy
 import sys
 import time
 from pathlib import Path
 
 MS_DIR = Path(__file__).resolve().parent
+PROCESS_DIR = MS_DIR / "process"
 
 PROCESS_SCRIPTS = [
     "process_init.py",
@@ -50,19 +46,22 @@ PROCESS_SCRIPTS = [
 
 def main():
     t0 = time.perf_counter()
-    ms_str = str(MS_DIR)
-    if ms_str not in sys.path:
-        sys.path.insert(0, ms_str)
+    os.chdir(MS_DIR)
+    for sub in (MS_DIR, MS_DIR / "ID", MS_DIR / "headers", PROCESS_DIR):
+        s = str(sub)
+        if s not in sys.path:
+            sys.path.insert(0, s)
 
     for script in PROCESS_SCRIPTS:
-        script_path = MS_DIR / script
+        script_path = PROCESS_DIR / script
+        if not script_path.exists():
+            script_path = MS_DIR / script
         if not script_path.exists():
             raise FileNotFoundError(f"Missing build script: {script_path}")
-        # Invalidate mutable ID_*, module_*, and split data subpackage modules between steps
         for mod_name in list(sys.modules):
             if mod_name != "module_info" and (
-                mod_name.startswith(("ID_", "module_", "menus.", "dialogs.", "scripts.", "troops."))
-                or mod_name in ("menus", "dialogs", "scripts", "troops")
+                mod_name.startswith(("ID_", "module_", "menus.", "dialogs.", "scripts.", "troops.", "mission_templates.", "triggers."))
+                or mod_name in ("menus", "dialogs", "scripts", "troops, "mission_templates", "triggers"")
             ):
                 del sys.modules[mod_name]
         importlib.invalidate_caches()
