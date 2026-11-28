@@ -23,7 +23,6 @@ slot_item_intelligence_requirement= 4
 ########################################################
 
 slot_agent_initial_entry_point    = 0
-slot_agent_target_entry_point     = 0
 slot_agent_target_x_pos           = 1
 slot_agent_target_y_pos           = 2
 slot_agent_is_alive_before_retreat= 3
@@ -445,7 +444,6 @@ slot_troop_lover               = 36
 
 slot_troop_trainer_met                       = 30
 slot_troop_trainer_waiting_for_result        = 31
-slot_troop_trainer_training_fight_won        = 32
 slot_troop_trainer_num_opponents_to_beat     = 33
 slot_troop_trainer_training_system_explained = 34
 slot_troop_trainer_opponent_troop            = 35
