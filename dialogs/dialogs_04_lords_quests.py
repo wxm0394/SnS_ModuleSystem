@@ -3827,7 +3827,7 @@ dialogs = [
   [anyone, "liege_defends_claim_4", [
   ], "{s48}", "lord_talk", [
     (store_sub, ":diff_val", "$g_talk_troop_faction", 15),
-    (val_add, ":diff_val", 216172782113785898),
+    (val_add, ":diff_val", "str_swadian_rebellion_monarch_response_2"),
     (str_store_string, s48, ":diff_val"),
   ]],
 
