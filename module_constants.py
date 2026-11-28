@@ -1121,3 +1121,13 @@ cb4_knowledge    = 17
 cb4_futurist     = 18
 cb4_convict      = 19
 cb4_homesteader  = 20
+
+# === Array & Utility Troop Slot Constants (Zero-Magic-Slot Refactor) ===
+slot_array_first_element             = 0
+slot_notification_menu_first_type    = 0
+slot_stack_selection_num_slots       = 0
+slot_stack_selection_total_amount    = 1
+
+# Banner background color lookup slots on trp_banner_background_color_array (0..130)
+globals().update({f"slot_banner_bg_color_{_i}": _i for _i in range(131)})
+
