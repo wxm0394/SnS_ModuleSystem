@@ -61,7 +61,7 @@ def main():
         for mod_name in list(sys.modules):
             if mod_name != "module_info" and (
                 mod_name.startswith(("ID_", "module_", "menus.", "dialogs.", "scripts.", "troops.", "mission_templates.", "triggers."))
-                or mod_name in ("menus", "dialogs", "scripts", "troops, "mission_templates", "triggers"")
+                or mod_name in ("menus", "dialogs", "scripts", "troops", "mission_templates", "triggers")
             ):
                 del sys.modules[mod_name]
         importlib.invalidate_caches()

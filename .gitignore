@@ -4,3 +4,4 @@ __pycache__/
 Switchyard/
 .DS_Store
 *.bak
+build_output/

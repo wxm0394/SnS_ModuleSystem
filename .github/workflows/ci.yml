@@ -1,0 +1,20 @@
+name: ModuleSystem Build & Parity Gate
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build, verify 0-byte SHA256 parity, and run static integrity gate
+        run: |
+          python3 -B process_all.py
+          python3 -B tools/verify_parity.py
+          python3 -B tools/check_module_integrity.py

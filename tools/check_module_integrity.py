@@ -63,6 +63,15 @@ def source_py_files() -> list[Path]:
 
 
 def check_constants_anchors(errors: list[str]) -> None:
+    mc_tree = ast.parse((MS_DIR / "module_constants.py").read_text(encoding="utf-8"))
+    seen_consts: dict[str, int] = {}
+    for node in mc_tree.body:
+        if isinstance(node, ast.Assign):
+            for t in node.targets:
+                if isinstance(t, ast.Name):
+                    if t.id in seen_consts:
+                        errors.append(f"Duplicate constant definition in module_constants.py: {t.id} at line {node.lineno}")
+                    seen_consts[t.id] = node.lineno
     resolved = {}
     for k in dir(mc):
         v = getattr(mc, k)
