@@ -17,7 +17,7 @@ from module_scenes import *
 from process_common import *
 
 def save_python_header():
-  ofile = open("./ID_scenes.py","w")
+  ofile = open("./ID/ID_scenes.py","w")
   for i_scene in range(len(scenes)):
     ofile.write("scn_%s = %d\n"%(convert_to_identifier(scenes[i_scene][0]),i_scene))
   ofile.close()

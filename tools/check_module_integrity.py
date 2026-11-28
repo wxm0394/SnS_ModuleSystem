@@ -9,7 +9,8 @@ import sys
 from pathlib import Path
 
 MS_DIR = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(MS_DIR))
+for _sub in (MS_DIR, MS_DIR / "ID", MS_DIR / "headers", MS_DIR / "process"):
+    sys.path.insert(0, str(_sub))
 
 from module_info import export_dir  # noqa: E402
 import module_constants as mc  # noqa: E402
@@ -55,7 +56,7 @@ def source_py_files() -> list[Path]:
     files = []
     for p in sorted(MS_DIR.rglob("*.py")):
         rel = p.relative_to(MS_DIR).as_posix()
-        if rel.startswith(("tools/", "Switchyard/", "ID_", "header_", "process_")):
+        if rel.startswith(("tools/", "Switchyard/", "ID/", "headers/", "process/", "ID_", "header_", "process_")):
             continue
         files.append(p)
     return files
@@ -104,6 +105,12 @@ def check_code_hygiene_and_refs(files: list[Path], errors: list[str]) -> set[str
             break
         for m in re.finditer(r'":var_\d+"', txt):
             errors.append(f"Residual compiler var {m.group(0)} in {rel}")
+            break
+        for m in re.finditer(r"\b\d{15,}\b", txt):
+            errors.append(f"Residual 64-bit raw tag mask {m.group(0)} in {rel}")
+            break
+        for m in re.finditer(r"\(\s*(?:troop|party|faction|scene|item|agent|quest|party_template)_(?:set_slot|get_slot|slot_eq|slot_ge|slot_neq)\s*,\s*[^,]+,\s*(\d+)\b", txt):
+            errors.append(f"Raw numeric slot index {m.group(1)} in {rel}")
             break
 
         for m in re.finditer(r'\(\s*call_script\s*,\s*"script_([^"]+)"', txt):

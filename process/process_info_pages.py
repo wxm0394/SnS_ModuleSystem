@@ -14,7 +14,7 @@ def save_info_pages():
   ofile.close()
 
 def save_python_header():
-  ofile = open("./ID_info_pages.py","w")
+  ofile = open("./ID/ID_info_pages.py","w")
   for i_info_page in range(len(info_pages)):
     ofile.write("ip_{0:s} = {1:d}\n".format(info_pages[i_info_page][0],i_info_page))
   ofile.write("\n\n")

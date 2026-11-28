@@ -7,7 +7,7 @@ def get_item_code(item):
   return code
 
 def save_python_header():
-  file = open("./ID_items.py","w")
+  file = open("./ID/ID_items.py","w")
   for i_item in range(len(items)):
     file.write("itm_{0:s} = {1:d}\n".format(convert_to_identifier(items[i_item][0]),i_item))
   file.close()
