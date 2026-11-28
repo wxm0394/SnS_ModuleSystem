@@ -808,8 +808,8 @@ scripts = [
       (val_add, ":total_fit", ":num_fit"),
     (try_end),
     (val_sub, ":slot_index", 2),
-    (troop_set_slot, "trp_stack_selection_amounts", 0, ":slot_index"),
-    (troop_set_slot, "trp_stack_selection_amounts", 1, ":total_fit"),
+    (troop_set_slot, "trp_stack_selection_amounts", slot_stack_selection_num_slots, ":slot_index"),
+    (troop_set_slot, "trp_stack_selection_amounts", slot_stack_selection_total_amount, ":total_fit"),
   ]),
 
   # script_remove_fit_party_member_from_stack_selection
@@ -822,7 +822,7 @@ scripts = [
     (troop_set_slot, "trp_stack_selection_amounts", ":slot_index", ":amount"),
     (troop_get_slot, ":total_amount", "trp_stack_selection_amounts", 1),
     (val_sub, ":total_amount", 1),
-    (troop_set_slot, "trp_stack_selection_amounts", 1, ":total_amount"),
+    (troop_set_slot, "trp_stack_selection_amounts", slot_stack_selection_total_amount, ":total_amount"),
     (try_begin),
       (neg|gt, ":amount", 0),
       (troop_get_slot, ":num_slots", "trp_stack_selection_amounts", 0),
@@ -836,7 +836,7 @@ scripts = [
         (troop_set_slot, "trp_stack_selection_ids", ":prev_index", ":value"),
       (try_end),
       (val_sub, ":num_slots", 1),
-      (troop_set_slot, "trp_stack_selection_amounts", 0, ":num_slots"),
+      (troop_set_slot, "trp_stack_selection_amounts", slot_stack_selection_num_slots, ":num_slots"),
     (try_end),
     (assign, reg0, ":troop_no"),
   ]),
