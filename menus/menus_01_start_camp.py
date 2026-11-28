@@ -2678,11 +2678,11 @@ game_menus = [
   ]),
 
   ("start_game_3", mnf_disable_all_keys, "Choose your scenario:", "none", [
-    (troop_set_slot, "trp_banner_background_color_array", 126, 0xFF212221),
-    (troop_set_slot, "trp_banner_background_color_array", 127, 0xFF212221),
-    (troop_set_slot, "trp_banner_background_color_array", 128, 0xFF2E3B10),
-    (troop_set_slot, "trp_banner_background_color_array", 129, 0xFF425D7B),
-    (troop_set_slot, "trp_banner_background_color_array", 130, 0xFF394608),
+    (troop_set_slot, "trp_banner_background_color_array", slot_banner_bg_color_126, 0xFF212221),
+    (troop_set_slot, "trp_banner_background_color_array", slot_banner_bg_color_127, 0xFF212221),
+    (troop_set_slot, "trp_banner_background_color_array", slot_banner_bg_color_128, 0xFF2E3B10),
+    (troop_set_slot, "trp_banner_background_color_array", slot_banner_bg_color_129, 0xFF425D7B),
+    (troop_set_slot, "trp_banner_background_color_array", slot_banner_bg_color_130, 0xFF394608),
   ], [
     ("custom_battle_scenario_1", [
     ], "THE WALKING UNDEAD", [
