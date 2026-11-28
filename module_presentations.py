@@ -1332,7 +1332,7 @@ presentations = [
     (try_end),
     ])
   ]),
-  ("battle", 0, mesh_cerberuspic, [
+  ("battle", 0, 0, [
     (ti_on_presentation_load, [
     (set_fixed_point_multiplier, 1000),
     (assign, "$g_formation_infantry_selected", 0),
@@ -1816,7 +1816,7 @@ presentations = [
     (try_end),
     ])
   ]),
-  ("sliders", 0, mesh_cerberuspic, [
+  ("sliders", 0, 0, [
     (ti_on_presentation_load, [
     (set_fixed_point_multiplier, 1000),
     (create_slider_overlay, "$g_presentation_obj_1", 0, 100),
@@ -1971,7 +1971,7 @@ presentations = [
     (overlay_set_text, "$g_presentation_obj_8", s1),
     ])
   ]),
-  ("arena_training", prsntf_read_only, mesh_cerberuspic, [
+  ("arena_training", prsntf_read_only, 0, [
     (ti_on_presentation_load, [
     (presentation_set_duration, 999999),
     (set_fixed_point_multiplier, 1000),
@@ -2663,7 +2663,7 @@ presentations = [
     (try_end),
     ])
   ]),
-  ("blindness", prsntf_read_only, mesh_cerberuspic, [
+  ("blindness", prsntf_read_only, 0, [
     (ti_on_presentation_load, [
     (set_fixed_point_multiplier, 1000),
     (create_mesh_overlay, reg1, mesh_blindness),
@@ -2676,7 +2676,7 @@ presentations = [
     (overlay_set_position, reg1, pos1),
     ])
   ]),
-  ("hp_hud", prsntf_read_only, mesh_cerberuspic, [
+  ("hp_hud", prsntf_read_only, 0, [
     (ti_on_presentation_load, [
     (set_fixed_point_multiplier, 1000),
     (create_mesh_overlay, "$g_hp_hud_pframe", mesh_hud_hp_frame),
@@ -2763,7 +2763,7 @@ presentations = [
     (try_end),
     ])
   ]),
-  ("game_escape", prsntf_read_only, mesh_cerberuspic, [
+  ("game_escape", prsntf_read_only, 0, [
     (ti_on_presentation_load, [
     (set_fixed_point_multiplier, 1000),
     (presentation_set_duration, 999999),
