@@ -729,3 +729,17 @@ mission_templates = [
   ]),
 
 ]
+
+from mission_templates.sns_tactics_occult import SNS_OCCULT_TACTICAL_TRIGGERS
+
+_CUSTOM_BATTLE_TACTICAL_TEMPLATES = {
+    "custom_battle",
+    "custom_battle_siege",
+    "custom_battle_5",
+}
+
+mission_templates = [
+    (mt[0], mt[1], mt[2], mt[3], mt[4], mt[5] + SNS_OCCULT_TACTICAL_TRIGGERS)
+    if mt[0] in _CUSTOM_BATTLE_TACTICAL_TEMPLATES else mt
+    for mt in mission_templates
+]
