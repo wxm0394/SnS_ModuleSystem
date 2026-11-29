@@ -1504,3 +1504,22 @@ mission_templates = [
   ]),
 
 ]
+
+from mission_templates.sns_tactics_occult import SNS_OCCULT_TACTICAL_TRIGGERS
+
+_TACTICAL_TARGET_TEMPLATES = {
+    "lead_charge",
+    "village_attack_bandits",
+    "village_raid",
+    "besiege_inner_battle_castle",
+    "besiege_inner_battle_town_center",
+    "castle_attack_walls_defenders_sally",
+    "castle_attack_walls_belfry",
+    "castle_attack_walls_ladder",
+}
+
+mission_templates = [
+    (mt[0], mt[1], mt[2], mt[3], mt[4], mt[5] + SNS_OCCULT_TACTICAL_TRIGGERS)
+    if mt[0] in _TACTICAL_TARGET_TEMPLATES else mt
+    for mt in mission_templates
+]

@@ -4,7 +4,7 @@
     "size": 84280
   },
   "conversation.txt": {
-    "sha256": "be384b355b5e9b7b4feb4af269a2d440fd4e7e3a5105046941982f3361c2b102",
+    "sha256": "f03a5d0598c2b46386a7f5f0c70b4af63566a246407c623cfbf3c8313dbe48a9",
     "size": 927688
   },
   "dialog_states.txt": {
@@ -36,7 +36,7 @@
     "size": 12358
   },
   "menus.txt": {
-    "sha256": "14cd55edd8a8d6c2980b3ea4a031cd9f15fa94faa6bc8a380e8fa3349e64ab9a",
+    "sha256": "3d74c266bcab044d010937dfcf9f6c06f96fa5d1e70f370f11412f8597424d55",
     "size": 1199362
   },
   "meshes.txt": {
@@ -44,8 +44,8 @@
     "size": 85850
   },
   "mission_templates.txt": {
-    "sha256": "4e1df6863dc026cf35a369e8e12b27045d4fb44b4da616bb95ee6d75a6999342",
-    "size": 1572962
+    "sha256": "baae84cecc0ae7e80ec8faf3089cbb249861ee75c23a7915586d3ce922dbfc92",
+    "size": 1673898
   },
   "music.txt": {
     "sha256": "5aa33aa82f79e9318bd02cd789793450c90b07770785f653e5dac63c495b2201",
@@ -76,8 +76,8 @@
     "size": 5037
   },
   "quick_strings.txt": {
-    "sha256": "eafb80b5ea8fbb10ce16fe99abd98acdf37b86f57a5173965f7ba00713017d1c",
-    "size": 144487
+    "sha256": "73aff30b6dbca7b9e076fa2fbd11f651f67c8f7b388e4e264163da0b5dbefc8d",
+    "size": 144764
   },
   "scene_props.txt": {
     "sha256": "f9e48905e3a2b776ea1163239d8abac7116b05ab0cfcc30691ea96f2a9c56da5",
@@ -92,7 +92,7 @@
     "size": 535239
   },
   "simple_triggers.txt": {
-    "sha256": "2c9bb9617de499ba10608ff93ef1513880c2d1d26d621058fc0c4f31b228fda2",
+    "sha256": "52fe47582adbbe2ae96e4e17f289b668e224cb6210544f94a7f6c1dc09d08460",
     "size": 57713
   },
   "skills.txt": {
@@ -120,7 +120,7 @@
     "size": 26
   },
   "triggers.txt": {
-    "sha256": "82fa8fca5da1c7befec2dc9dd5bedd38227fe54aa222265850ba9cc6b30b7cb5",
+    "sha256": "08d8635a57793984c7a1cac3fa3dc55587e0c537faaa4953c0a7fa6541fc9715",
     "size": 139561
   },
   "troops.txt": {
