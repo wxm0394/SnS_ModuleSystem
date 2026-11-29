@@ -1449,3 +1449,24 @@ scene_props = [
   ("obstacle_fallen_tree_a", 0, "destroy_tree_a", "bo_destroy_tree_a", []),
   ("obstacle_fallen_tree_b", 0, "destroy_tree_b", "bo_destroy_tree_b", []),
 ]
+
+# === Mount Dynamic Point-Light Trigger onto Flare & Brazier Scene Props ===
+from mission_templates.sns_tactics_occult import build_flare_scene_prop_trigger
+
+_FLARE_SCENE_PROPS = {
+    "brazier_with_fire": (480, 360, 140),
+    "torch": (450, 330, 120),
+    "cooking_fire": (460, 320, 110),
+}
+
+scene_props = [
+    (
+        sp[0],
+        sp[1],
+        sp[2],
+        sp[3],
+        list(sp[4]) + [build_flare_scene_prop_trigger(*_FLARE_SCENE_PROPS[sp[0]])],
+    )
+    if sp[0] in _FLARE_SCENE_PROPS else sp
+    for sp in scene_props
+]

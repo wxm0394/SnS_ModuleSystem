@@ -90,7 +90,7 @@ SLOT_CORPSE_USED_BASE               = 170
 # Use the two helper builders below in `module_items.py` and `module_scene_props.py`, while the
 # three mission triggers below handle dynamic fog, shadow stealth, and flare exposure.
 
-def build_flare_or_smoke_item_trigger(is_flare: int = 1, flare_prop_id: str = "spr_torch_a"):
+def build_flare_or_smoke_item_trigger(is_flare: int = 1, flare_prop_id: str = "spr_brazier_with_fire"):
     """
     Attach to flare pistol ammo or steam smoke bombs in `module_items.py`.
     `pos1` automatically holds the exact missile impact coordinates.
@@ -122,9 +122,11 @@ def build_flare_or_smoke_item_trigger(is_flare: int = 1, flare_prop_id: str = "s
     ])
 
 
-def build_flare_scene_prop_trigger(red: int = 255, green: int = 190, blue: int = 110):
+def build_flare_scene_prop_trigger(red: int = 480, green: int = 360, blue: int = 140):
     """Attach to flare/brazier scene prop in `module_scene_props.py`."""
     return (ti_on_init_scene_prop, [
+        (set_position_delta, 0, 0, 85),
+        (set_current_color, red, green, blue),
         (add_point_light_to_entity, 25, 40),
         (particle_system_add_new, "psys_torch_fire"),
     ])

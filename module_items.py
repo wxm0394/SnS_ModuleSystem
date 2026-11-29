@@ -1151,3 +1151,24 @@ items = [
   ["phoenix_shield", "Phoenix Inferno", [("PhoenixShield", 0)], itp_type_shield|itp_civilian|itp_wooden_parry|itp_unique, itcf_carry_round_shield, 1816, weight(3.500000)|abundance(100)|body_armor(1)|hit_points(999)|speed_rating(76)|weapon_length(62), imodbits_shield, []],
   ["end_items", "End Items", [("raw_meat", 0)], itp_type_goods, 0, 12, weight(40.000000)|abundance(100), imodbits_none, []],
 ]
+
+# === Mount Occult Flare & Black-Powder Smoke Item Triggers ===
+from mission_templates.sns_tactics_occult import build_flare_or_smoke_item_trigger
+
+_FLARE_AMMO_ITEMS = {
+    "phoenix_arrows",
+    "fireofthegods",
+    "silverbullets",
+}
+
+_SMOKE_AMMO_ITEMS = {
+    "cartridges",
+    "throwingskulls",
+    "slayersaltdarts",
+}
+
+for _itm in items:
+    if _itm[0] in _FLARE_AMMO_ITEMS:
+        _itm[8] = list(_itm[8]) + [build_flare_or_smoke_item_trigger(1, "spr_brazier_with_fire")]
+    elif _itm[0] in _SMOKE_AMMO_ITEMS:
+        _itm[8] = list(_itm[8]) + [build_flare_or_smoke_item_trigger(0)]
